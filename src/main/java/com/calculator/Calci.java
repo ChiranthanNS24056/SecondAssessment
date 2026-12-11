@@ -2,7 +2,7 @@ package com.calculator;
 
 import java.util.ArrayList;
 import java.util.Scanner;
-import java.util.HashMap;
+
 
 public class Calculator {
 
@@ -17,7 +17,10 @@ public class Calculator {
 public int getNumber(int number) {
     if (number > 0) {
         return 1;
-    } else {
+    }  if (number > 0)
+{ return 1;
+}
+else {
         return 0;
     }
 }
