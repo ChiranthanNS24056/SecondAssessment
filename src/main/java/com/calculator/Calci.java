@@ -20,9 +20,16 @@ public class Calci {
 }
 public class Calculator {
 
-    public boolean isPositive(int number) {
+    public int add(int a, int b) {
+        return a + b;
+    }
 
-        if (number > 0 == true) {
+    public int divide(int a, int b) {
+        return a / b;
+    }
+
+    public boolean isPositive(int number) {
+        if (number > 0) {
             return true;
         } else {
             return false;
