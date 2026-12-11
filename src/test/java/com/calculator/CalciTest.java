@@ -10,7 +10,7 @@ public class CalciTest {
 
     @Test
     public void testAdd() {
-        assertEquals(8, calc.add(5, 3));
+        assertEquals(8, calc.add 3));
     }
 
     @Test
