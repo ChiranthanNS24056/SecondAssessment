@@ -5,22 +5,27 @@
 
     <modelVersion>4.0.0</modelVersion>
 
+    <!-- Maven Project Coordinates -->
     <groupId>com.calculator</groupId>
     <artifactId>simple-calculator</artifactId>
     <version>1.0-SNAPSHOT</version>
 
+    <!-- Project Properties -->
     <properties>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 
-        <!-- SonarQube Properties -->
+        <!-- SonarQube Configuration -->
         <sonar.projectKey>simple-calculator</sonar.projectKey>
         <sonar.projectName>Simple Calculator</sonar.projectName>
         <sonar.host.url>http://localhost:9000</sonar.host.url>
     </properties>
 
+    <!-- Dependencies -->
     <dependencies>
+
+        <!-- JUnit 5 API -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter-api</artifactId>
@@ -28,14 +33,17 @@
             <scope>test</scope>
         </dependency>
 
+        <!-- JUnit 5 Engine -->
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter-engine</artifactId>
             <version>5.10.0</version>
             <scope>test</scope>
         </dependency>
+
     </dependencies>
 
+    <!-- Build Configuration -->
     <build>
         <plugins>
 
