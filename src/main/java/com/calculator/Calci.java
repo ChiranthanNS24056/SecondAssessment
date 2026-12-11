@@ -18,21 +18,3 @@ public class Calci {
         System.out.println("Subtraction (5 - 3): " + calc.subtract(5, 3));
     }
 }
-public class Calculator {
-
-    public int add(int a, int b) {
-        return a + b;
-    }
-
-    public int divide(int a, int b) {
-        return a / b;
-    }
-
-    public boolean isPositive(int number) {
-        if (number > 0) {
-            return true;
-        } else {
-            return false;
-        }
-    }
-}
