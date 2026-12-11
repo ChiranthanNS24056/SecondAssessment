@@ -14,3 +14,17 @@ public class Calculator {
         return a - b;
     }
 }
+public int getNumber(int number) {
+    if (number > 0) {
+        return 1;
+    } else {
+        return 0;
+    }
+}
+public boolean isPositive(int number) {
+    if (number > 0) {
+        return true;
+    } else {
+        return false;
+    }
+}
