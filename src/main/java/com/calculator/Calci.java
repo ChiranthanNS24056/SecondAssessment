@@ -18,3 +18,19 @@ public class Calci {
         System.out.println("Subtraction (5 - 3): " + calc.subtract(5, 3));
     }
 }
+package com.calculator;
+
+import java.util.ArrayList;
+import java.util.Scanner;
+import java.util.HashMap;
+
+public class Calculator {
+
+    public int add(int a, int b) {
+        return a + b;
+    }
+
+    public int subtract(int a, int b) {
+        return a - b;
+    }
+}
